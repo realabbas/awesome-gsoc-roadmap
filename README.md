@@ -13,6 +13,7 @@ A comprehensive curated list of available GSOC 2020 Guides, Write-ups and Tutori
 - [Youtube Videos By Past Participants](#Youtube)
 - [Available Programs](#available-programs)
 - [Contribution guide](contributing.md)
+- [Tools](#tools)
 - [Archive](#Archive)
 - [Proposals]()
 
@@ -67,6 +68,10 @@ A comprehensive curated list of available GSOC 2020 Guides, Write-ups and Tutori
     * [How to prepare for Google Summer of Code GSoC Hindi/Hinglish](https://www.youtube.com/watch?v=RpdjewNuPzc)
     * [GSoC: How to find projects and build a proposal Hindi/Hinglish Coding Blocks](https://www.youtube.com/watch?v=RpdjewNuPzc&list=PLl4Y2XuUavmvewAv_PUlXgzXWY44xjWmo&index=1)
     
+### Tools
+
+- [Issue Scout](https://first-pr-scout.vercel.app/) - Browse a GSoC 2027 watchlist of 183 organizations from the 2026 cohort and explore their live GitHub issues.
+
 ### Archive
 
 - [2020 Organizations](https://summerofcode.withgoogle.com/archive/2020/organizations/)
